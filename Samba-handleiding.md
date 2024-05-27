@@ -1,7 +1,9 @@
 Samba server handleiding
 
+
 Let op! alles configureren met root account
 Machine1 Linux
+
 1. open konsole
 2. inloggen met root account "su"  enter en daarna wachtwoord van root
 3. cd /home
@@ -14,14 +16,19 @@ Machine1 Linux
 					path = /home/smbjevoornaam
 					writeable = yes
 					comment = "Het is optioneel"
+
 	als je klaar bent, druk op ESC daarna :wq!
+
+
 8. systemctl start smb.service
 9. systemctl start nmb.service
 10. systemctl stop firewalld.service
 11. smbpasswd -a "gebruikersnaam"                            smbpasswd -a student
 12. ip a "kopieer het ip-adres van Linux machine"
 
+
 Machine2 Windows client
+
 
 1. Open Deze PC
 2. Maak een netwerk verbinding
