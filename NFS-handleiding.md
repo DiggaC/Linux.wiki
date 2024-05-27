@@ -1,8 +1,11 @@
 NFS server configureren
 
+
 Let op! alles configureren met root account
 
+
 Machine1 server "Linux"
+
 1. Open konsole
 2. cd /home
 3. mkdir nfspublic
@@ -24,6 +27,7 @@ Machine1 server "Linux"
     /home/nfspublic 192.168.121.0/255.255.255.0
 
 Machine2 client "Linux"
+
 1. Open konsole 
 2. cd /home
 3. mkdir nfsjevoornaam
